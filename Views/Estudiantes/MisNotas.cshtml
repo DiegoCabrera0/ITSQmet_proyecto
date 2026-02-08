@@ -1,0 +1,60 @@
+﻿@model IEnumerable<ITSQMet_Educativo.Models.Nota>
+
+@{
+    ViewData["Title"] = "Mis Notas";
+}
+
+<h2>Mis Notas</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info" role="alert">
+        No tienes notas registradas todavía.
+    </div>
+}
+else
+{
+    <table class="table table-striped table-hover table-bordered mt-3">
+        <thead class="table-dark">
+            <tr>
+                <th>N1</th>
+                <th>N2</th>
+                <th>N3</th>
+                <th>EX</th>
+                <th>Promedio</th>
+                <th>Recomendaciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var nota in Model)
+            {
+                <tr>
+                    <td>@nota.N1</td>
+                    <td>@nota.N2</td>
+                    <td>@nota.N3</td>
+                    <td>@nota.EX</td>
+                    <td>
+                        @if (nota.Promedio >= 7)
+                        {
+                            <span class="text-success">@nota.Promedio</span>
+                        }
+                        else
+                        {
+                            <span class="text-warning">@nota.Promedio</span>
+                        }
+                    </td>
+                    <td>
+                        @if (nota.Promedio < 7)
+                        {
+                            <span class="text-warning">Reforzar estudio</span>
+                        }
+                        else
+                        {
+                            <span class="text-success">Buen rendimiento</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

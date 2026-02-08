@@ -1,0 +1,44 @@
+﻿@model ITSQMet_Educativo.Models.Asistencia
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Asistencia</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Id" />
+            <div class="form-group">
+                <label asp-for="EstudianteId" class="control-label"></label>
+                <input asp-for="EstudianteId" class="form-control" />
+                <span asp-validation-for="EstudianteId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="TotalClases" class="control-label"></label>
+                <input asp-for="TotalClases" class="form-control" />
+                <span asp-validation-for="TotalClases" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ClasesAsistidas" class="control-label"></label>
+                <input asp-for="ClasesAsistidas" class="form-control" />
+                <span asp-validation-for="ClasesAsistidas" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

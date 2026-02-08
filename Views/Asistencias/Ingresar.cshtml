@@ -1,0 +1,52 @@
+﻿@model ITSQMet_Educativo.Models.Asistencia
+@{
+    ViewData["Title"] = "Ingresar Asistencias";
+}
+
+<h2>Ingresar Asistencias</h2>
+
+<!-- Mensajes de éxito o error -->
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["Mensaje"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        @TempData["Error"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<form asp-action="Ingresar" method="post" class="mt-3">
+    <div class="mb-3">
+        <label asp-for="EstudianteId" class="form-label">Estudiante</label>
+        <select asp-for="EstudianteId" class="form-select" asp-items="@(new SelectList(ViewBag.Estudiantes, "Id", "Nombre"))">
+            <option value="">Seleccione un estudiante</option>
+        </select>
+        <span asp-validation-for="EstudianteId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="TotalClases" class="form-label">Total Clases</label>
+        <input asp-for="TotalClases" class="form-control" />
+        <span asp-validation-for="TotalClases" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ClasesAsistidas" class="form-label">Clases Asistidas</label>
+        <input asp-for="ClasesAsistidas" class="form-control" />
+        <span asp-validation-for="ClasesAsistidas" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Guardar Asistencia</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

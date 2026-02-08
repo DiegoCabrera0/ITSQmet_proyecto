@@ -1,0 +1,64 @@
+﻿@model ITSQMet_Educativo.Models.Nota
+@{
+    ViewData["Title"] = "Ingresar Notas";
+}
+
+<h2>Ingresar Notas</h2>
+
+<!-- Mensajes de éxito o error -->
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["Mensaje"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        @TempData["Error"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<form asp-action="Ingresar" method="post" class="mt-3">
+    <div class="mb-3">
+        <label asp-for="EstudianteId" class="form-label">Estudiante</label>
+        <select asp-for="EstudianteId" class="form-select" asp-items="@(new SelectList(ViewBag.Estudiantes, "Id", "Nombre"))">
+            <option value="">Seleccione un estudiante</option>
+        </select>
+        <span asp-validation-for="EstudianteId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="N1" class="form-label">N1</label>
+        <input asp-for="N1" class="form-control" />
+        <span asp-validation-for="N1" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="N2" class="form-label">N2</label>
+        <input asp-for="N2" class="form-control" />
+        <span asp-validation-for="N2" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="N3" class="form-label">N3</label>
+        <input asp-for="N3" class="form-control" />
+        <span asp-validation-for="N3" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="EX" class="form-label">EX</label>
+        <input asp-for="EX" class="form-control" />
+        <span asp-validation-for="EX" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Guardar Nota</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

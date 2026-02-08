@@ -1,0 +1,38 @@
+﻿@model IEnumerable<ITSQMet_Educativo.Models.ProfesorDashboardViewModel>
+
+<h2>Dashboard del Profesor</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nombre Estudiante</th>
+            <th>Cédula</th>
+            <th>Promedio</th>
+            <th>Asistencia (%)</th>
+            <th>Recomendaciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var e in Model)
+        {
+            <tr>
+                <td>@e.NombreEstudiante</td>
+                <td>@e.Cedula</td>
+                <td>@e.Promedio</td>
+                <td>@e.PorcentajeAsistencia</td>
+                <td>
+                    @if (e.Promedio < 7)
+                    {
+                        <span class="text-warning">Promedio bajo. Reforzar temas.</span>
+
+                        <br />
+                    }
+                    @if (e.PorcentajeAsistencia < 75)
+                    {
+                        <span class="text-danger">Asistencia baja.</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

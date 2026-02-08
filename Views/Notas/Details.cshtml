@@ -1,0 +1,48 @@
+﻿@model ITSQMet_Educativo.Models.Nota
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Nota</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.EstudianteId)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.EstudianteId)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.N1)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.N1)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.N2)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.N2)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.N3)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.N3)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.EX)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.EX)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>

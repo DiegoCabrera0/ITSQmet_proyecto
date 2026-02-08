@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\controllers\\profesorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:controllers\\profesorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\controllers\\estudiantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:controllers\\estudiantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\views\\estudiantes\\misnotas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:views\\estudiantes\\misnotas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\views\\asistencias\\ingresar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:views\\asistencias\\ingresar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\views\\notas\\ingresar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:views\\notas\\ingresar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\views\\profesors\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:views\\profesors\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\profesordashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\profesordashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\estudiantenotasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\estudiantenotasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\controllers\\asistenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:controllers\\asistenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\views\\profesors\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:views\\profesors\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\profesorregistroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\profesorregistroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\views\\estudiantes\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:views\\estudiantes\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\estudianteregistroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\estudianteregistroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Data\\Migrations\\20260208165710_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Data\\Migrations\\20260208165710_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\analitica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\analitica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\models\\profesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:models\\profesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|c:\\users\\dell\\source\\repos\\itsqmet_educativo\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5728DEAF-1B5E-462B-BB29-89B09BB8A6E5}|ITSQMet_Educativo.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T18:15:16.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Nota.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Nota.cs",
+              "RelativeDocumentMoniker": "Models\\Nota.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Nota.cs",
+              "RelativeToolTip": "Models\\Nota.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:31:58.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Asistencia.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Asistencia.cs",
+              "RelativeDocumentMoniker": "Models\\Asistencia.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Asistencia.cs",
+              "RelativeToolTip": "Models\\Asistencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:32:37.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ingresar.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Notas\\Ingresar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Notas\\Ingresar.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Notas\\Ingresar.cshtml",
+              "RelativeToolTip": "Views\\Notas\\Ingresar.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T17:36:31.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ingresar.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Asistencias\\Ingresar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Asistencias\\Ingresar.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Asistencias\\Ingresar.cshtml",
+              "RelativeToolTip": "Views\\Asistencias\\Ingresar.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAiwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T17:40:59.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MisNotas.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Estudiantes\\MisNotas.cshtml",
+              "RelativeDocumentMoniker": "Views\\Estudiantes\\MisNotas.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Estudiantes\\MisNotas.cshtml",
+              "RelativeToolTip": "Views\\Estudiantes\\MisNotas.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAiwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T17:49:24.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EstudiantesController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Controllers\\EstudiantesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EstudiantesController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Controllers\\EstudiantesController.cs",
+              "RelativeToolTip": "Controllers\\EstudiantesController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwE8AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T17:12:05.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProfesorsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Controllers\\ProfesorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProfesorsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Controllers\\ProfesorsController.cs",
+              "RelativeToolTip": "Controllers\\ProfesorsController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwDcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T17:26:12.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T18:01:49.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T17:58:17.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Profesors\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profesors\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Profesors\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Profesors\\Dashboard.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T17:55:58.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProfesorDashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\ProfesorDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ProfesorDashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\ProfesorDashboardViewModel.cs",
+              "RelativeToolTip": "Models\\ProfesorDashboardViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T17:55:12.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EstudianteNotasViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\EstudianteNotasViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\EstudianteNotasViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\EstudianteNotasViewModel.cs",
+              "RelativeToolTip": "Models\\EstudianteNotasViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T17:47:47.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AsistenciasController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Controllers\\AsistenciasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AsistenciasController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Controllers\\AsistenciasController.cs",
+              "RelativeToolTip": "Controllers\\AsistenciasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T17:39:53.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NotasController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Controllers\\NotasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NotasController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Controllers\\NotasController.cs",
+              "RelativeToolTip": "Controllers\\NotasController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T17:35:01.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Registrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Profesors\\Registrar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profesors\\Registrar.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Profesors\\Registrar.cshtml",
+              "RelativeToolTip": "Views\\Profesors\\Registrar.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T17:30:39.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProfesorRegistroViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\ProfesorRegistroViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ProfesorRegistroViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\ProfesorRegistroViewModel.cs",
+              "RelativeToolTip": "Models\\ProfesorRegistroViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T17:29:57.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Registrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Estudiantes\\Registrar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Estudiantes\\Registrar.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Views\\Estudiantes\\Registrar.cshtml",
+              "RelativeToolTip": "Views\\Estudiantes\\Registrar.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T17:22:28.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EstudianteRegistroViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\EstudianteRegistroViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\EstudianteRegistroViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\EstudianteRegistroViewModel.cs",
+              "RelativeToolTip": "Models\\EstudianteRegistroViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA8wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T17:15:34.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:59:17.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260208165710_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Data\\Migrations\\20260208165710_Inicial.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20260208165710_Inicial.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Data\\Migrations\\20260208165710_Inicial.cs",
+              "RelativeToolTip": "Data\\Migrations\\20260208165710_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:57:11.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:48:41.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Analitica.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Analitica.cs",
+              "RelativeDocumentMoniker": "Models\\Analitica.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Analitica.cs",
+              "RelativeToolTip": "Models\\Analitica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:41:46.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:36:01.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Profesor.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Profesor.cs",
+              "RelativeDocumentMoniker": "Models\\Profesor.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Profesor.cs",
+              "RelativeToolTip": "Models\\Profesor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:31:03.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\ITSQMet_Educativo\\Models\\Estudiante.cs",
+              "RelativeToolTip": "Models\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:30:14.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+﻿@model ITSQMet_Educativo.Models.Nota
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Nota</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Id" />
+            <div class="form-group">
+                <label asp-for="EstudianteId" class="control-label"></label>
+                <input asp-for="EstudianteId" class="form-control" />
+                <span asp-validation-for="EstudianteId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="N1" class="control-label"></label>
+                <input asp-for="N1" class="form-control" />
+                <span asp-validation-for="N1" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="N2" class="control-label"></label>
+                <input asp-for="N2" class="form-control" />
+                <span asp-validation-for="N2" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="N3" class="control-label"></label>
+                <input asp-for="N3" class="form-control" />
+                <span asp-validation-for="N3" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="EX" class="control-label"></label>
+                <input asp-for="EX" class="form-control" />
+                <span asp-validation-for="EX" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

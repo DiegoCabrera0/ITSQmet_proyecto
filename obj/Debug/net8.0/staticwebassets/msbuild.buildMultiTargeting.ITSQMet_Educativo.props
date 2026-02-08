@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ITSQMet_Educativo.props" />
+</Project>
